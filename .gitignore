@@ -1,0 +1,12 @@
+# Jupyter
+.ipynb_checkpoints
+
+# Чувствительные данные
+.env
+
+# Скомпилированные файлы Python
+__pycache__/
+*.pyc
+
+# Временные файлы macOS
+.DS_Store
